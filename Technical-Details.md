@@ -1,9 +1,9 @@
 TECHNICAL DETAILS (WIP)
 =======================
 
-MCPE = Minecraft: Pocket Edition clients
-PROXY = Dragonet Proxy
-REMOTE = Remote server, can either be a PC server or a PE server
+MCPE = Minecraft: Pocket Edition clients <br />
+PROXY = Dragonet Proxy <br />
+REMOTE = Remote server, can either be a PC server or a PE server <br />
 
 ## The Whole Process
 * 1. MCPE connects to the PROXY
