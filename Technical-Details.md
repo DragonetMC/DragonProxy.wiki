@@ -15,4 +15,5 @@ REMOTE = Remote server, can either be a PC server or a PE server <br />
 * 6. `UpstreamSession` connects to REMOTE
 * 7. `UpstreamSession` try to complete login process for REMOTE
 * 8. `UpstreamSession` logged into REMOTE
-* 9. Start translate packets between `MCPE <-> PROXY <-> REMOTE`
+* 9. Start translating packets between `MCPE <-> PROXY <-> REMOTE`
+
