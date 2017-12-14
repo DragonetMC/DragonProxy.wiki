@@ -9,7 +9,7 @@ REMOTE = Remote server, can either be a PC server or a PE server <br />
 * 1. MCPE connects to the PROXY
 * 2. PROXY accepts MCPE clients and reply login success message (LoginStatusPacket)
 * 3. PROXY creates a `DownstreamSession` for MCPE 
-* 4. PROXT reads the config and find out the default remote server to connect
+* 4. PROXY reads the config and find out the default remote server to connect
 * 5. PROXY creates a suitable implementation of `UpstreamSession`(decided by remote server type, PC or PE)
     and map it to the source `DownstreamSession`(MCPE)
 * 6. `UpstreamSession` connects to REMOTE
