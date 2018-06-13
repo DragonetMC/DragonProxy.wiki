@@ -13,3 +13,5 @@ Start off by obtaining the DragonProxy BungeeCord Plugin [here](https://ci.codem
 Now inside of the plugin configuration file, the only thing that should be there is `auth_bypass_ip: ["127.0.0.1"]`. Set this to be the IP you use to connect to DragonProxy (if you are hosting this on your local machine without port forwarding, set it to `localhost`) and this will allow Xbox accounts to join. Spigot servers running through BungeeCord need no additional setup, BungeeCord handles all of that.
 
 In your DragonProxy configuration, change `mode: <mode>` to `mode: hybrid`. Start up DragonProxy and you should be able to join with just your Xbox Live account! 
+
+Wrote by https://github.com/RednedEpic
