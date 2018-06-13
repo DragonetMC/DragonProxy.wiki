@@ -1,6 +1,6 @@
 **In order for this to work, you MUST have Java 8 installed. You can obtain Java [here](https://www.java.com/en/download/)**
 
-Create a new folder and download a DragonProxy jar from [here for release](https://github.com/DragonetMC/DragonProxy/releases) or [here for snapshot](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/artifact/api/target/dragonproxy-api-0.3.4.5-SNAPSHOT.jar), and then follow the instructions below depending on your OS.
+Create a new folder and download a DragonProxy jar from [here for release](https://github.com/DragonetMC/DragonProxy/releases) or [here for snapshot](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/artifact/proxy/target/), and then follow the instructions below depending on your OS.
  #### Windows
  - Create a text file called **run.bat** and open it with a text editor such as Notepad or Notepad++. Type the text below into your **run.bat** file.
  - ``java -jar dragonproxy-x.x.x.jar``(where x.x.x is the version)
