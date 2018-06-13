@@ -1,16 +1,25 @@
-# This is a tutorial on how to compile DragonProxy.
-This tutorial is for compiling for the command line, we assume you have [maven3](https://maven.apache.org/download.cgi) installed.
+**In order for this to work, you MUST have Java 8, the Java Development Kit and Maven. You can download the JDK from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or from your OS's package manager. Maven is obtainable [here](https://maven.apache.org/download.cgi)**
 
-## Prerequisites
-* Git installed
-* Maven3 installed
-* Java 8 JDK and JRE
+**Make sure Maven is in your `PATH` (there are plenty of tutorials online).**
 
-## Instructions
-1. Open a new command line / terminal window. On Windows open a Git window [download](https://git-scm.com/download/win).
-2. Clone the repo by typing `git clone https://github.com/DragonetMC/DragonProxy`. 
-3. Change the current directory to the repo by typing `cd DragonProxy`
-4. Now change the current directory to "proxy" (`cd proxy`).
-5. Finally, type `mvn package` to compile.
+Make sure to setup your Environment Variables or else Java and Maven will not function correctly (tutorials can be found online as well). 
 
-Done! The file is stored in the "target" folder.
+#### Windows
+Install [git scm](https://git-scm.com/downloads) and run `git clone https://github.com/DragonetMC/DragonProxy`
+
+Then run `cd DragonProxy` and `mvn package`.
+
+If all goes well, the DragonProxy jar can be found in `proxy\target`.\
+The DragonProxy plugins should be in the `plugin` directory, Enjoy!
+
+#### Linux
+Install [git](https://git-scm.com/download/linux) and run `git clone https://github.com/DragonetMC/DragonProxy`
+
+Then run `cd DragonProxy` and `mvn package`.
+
+If all goes well, the DragonProxy jar can be found in `proxy\target`.\
+The DragonProxy plugins should be in the `plugin` directory, Enjoy!
+
+#### macOS documentation coming soon
+
+Updated by https://github.com/RednedEpic
