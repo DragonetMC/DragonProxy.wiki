@@ -64,3 +64,5 @@ The amount of threads that will process Minecraft: Bedrock Edition packets. Only
 
 `disable_packet_events: true`\
 Allows you to disable packet events to save performance. Only do this if you are experiencing lots of performance issues.
+
+Wrote by https://github.com/RednedEpic
