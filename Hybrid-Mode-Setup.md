@@ -6,6 +6,8 @@
 ## What is Hybrid Mode?
 Hybrid mode allows for the connection of players VIA Xbox Live to BungeeCord. These players are not required to have an actual Minecraft: Java Edition account but they are required to have an Xbox Live account. This can only be configured for servers with the DragonProxy BungeeCord Plugin.
 
+![Setup image](https://github.com/DragonetMC/DragonProxy/blob/master/screenshots/dragonproxysetup.png)
+
 ## Setting it Up
 Start off by obtaining the DragonProxy BungeeCord Plugin [here](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/). Select the build you'd like to download then navigate to `plugin\bungee\target`, then download `dragonproxy-plugin-bungee-0.3.4.5-SNAPSHOT.jar
 `. Now you can put that jar inside your BungeeCord plugins folder.
