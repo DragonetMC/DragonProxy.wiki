@@ -21,4 +21,4 @@ Create a new folder and download a DragonProxy jar from [here for release](https
  - Then in your default terminal application, make the file executable by either running ``chmod +x ~/DragonProxy/run.sh`` or by changing the permissions in the file's properties.
  - Then in your terminal application, type ``chmod +x ~/DragonProxy/run.sh`` to start DragonProxy. DragonProxy will generate all the files necesarry to start applying plugins or modifying the config.
 #### Docker
-see [https://github.com/DragonetMC/DragonProxy/blob/master/DOCKER.md](https://github.com/DragonetMC/DragonProxy/blob/master/DOCKER.md)
+See [https://github.com/DragonetMC/DragonProxy/blob/master/DOCKER.md](https://github.com/DragonetMC/DragonProxy/blob/master/DOCKER.md)
