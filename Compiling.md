@@ -1,5 +1,3 @@
-## Compiling
-
 ### Prerequisites
 * Java 8 (or above?)  
 * Maven
