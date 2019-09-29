@@ -1,27 +1,53 @@
-## Welcome to DragonProxy wiki
+# DragonProxy
 
-### 1. Presentation
-DragonProxy is the only Minecraft: Bedrock Edition <=> Minecraft: Java Edition bridge, based on protocol translation.<br />
-With this proxy, PE players (W10, Android / IOS) can join PC servers.<br />
-This is probably the future of Minecraft servers, as Microsoft does not provide featured PE server publicly !
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](http://www.gnu.org/licenses/gpl-3.0)
+[![Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/CmkxTz2)
+[![Build Status](https://ci.codemc.org/buildStatus/icon?job=DragonetMC/DragonProxy)](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/)
 
-### 2. How it works
-Here is a small description of the protocol translator :<br />
+*A proxy made to allow **Minecraft: Bedrock Edition** clients to connect to **Minecraft: Java Edition** servers.*
 
- - #### 1. [JRakNet](https://github.com/JRakNet/JRakNet)<br />
-This is a java based Raknet protocole implementation.
+The goal of DragonProxy is to bridge Minecraft: Bedrock Edition and Minecraft: Java Edition by allowing Bedrock clients to join Java Edition servers. 
+It is, however, still in development and not everything works currently.
 
- - #### 2. [RaknetInterface](https://github.com/DragonetMC/DragonProxy/blob/master/proxy/src/main/java/org/dragonet/proxy/network/RaknetInterface.java)<br />
-This is a light Minecraft PE server.
+------
 
- - #### 3. [UpStreamSession](https://github.com/DragonetMC/DragonProxy/blob/master/proxy/src/main/java/org/dragonet/proxy/network/UpstreamSession.java)<br />
-This class manage the PE packets listener / sender.
+DragonProxy is a **standalone** program. It is NOT a plugin. It simply works as a proxy and requires its own directory
+and configuration files.
 
- - #### 4. [PacketTranslator + cache](Packets.md))<br />
-The packet translator PE <=> PC with caching for later use of the data.
+------
 
- - #### 5. [DownStreamSession](https://github.com/DragonetMC/DragonProxy/blob/master/proxy/src/main/java/org/dragonet/proxy/network/PCDownstreamSession.java)<br />
-This class manage the PC packets listener / sender.
+### What's been done so far
+The project has been undergoing a rewrite for some time, and development has recently picked up again.
 
- - #### 6. [MCProtocolLib](https://github.com/Steveice10/MCProtocolLib)<br />
-This library is used to create a Minecraft PC client for connecting to PC servers.
+- [x] RakNet broadcasting
+- [x] Joining the remote server
+- [x] Chat and commands support
+  - [ ] Proper translation support
+- [ ] Chunks
+   - [x] Block translation (on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
+   - [ ] Block entities
+   - [ ] Biome colours
+- [ ] Player movement (somewhat working on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
+- [ ] Inventory support
+  - [x] Item NBT translation (name and lore, more to come soon)
+- [x] Viewing entities (on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
+- [x] Effects
+- [ ] Block breaking / placing
+- [x] Authentication (online mode)
+- [x] Titles
+- [x] Bossbar
+- [ ] Scoreboard
+- [ ] Statistics viewing (./stats)
+  - [x] General
+  - [ ] Items
+  - [ ] Mobs
+
+A more comprehensive TODO list will be created in an issue in the future.
+
+### Download
+No updated releases are currently available.
+ - [snapshots](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/): developments builds, unstable, latest features (recommended)
+
+### Libraries used
+* [NukkitX Protocol Library](https://github.com/NukkitX/Protocol)
+* [MCProtocolLib by Steveice10](https://github.com/Steveice10/MCProtocolLib)
