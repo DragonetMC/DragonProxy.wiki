@@ -1,4 +1,3 @@
-## Donating
 Donating helps support the project and its developers.  
   
 You can donate at [OpenCollective](https://opencollective.com/DragonetMC) or [Patreon](https://patreon.com/DragonetMC). 
