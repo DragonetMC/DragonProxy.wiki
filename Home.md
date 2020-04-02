@@ -16,38 +16,22 @@ and configuration files.
 
 ------
 
-### What's been done so far
-The project has been undergoing a rewrite for some time, and development has recently picked up again.
+## Setup
+1. Download the latest build [on jenkins](https://ci.codemc.io/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/).  
+2. Run DragonProxy with `java -jar DragonProxy.jar`  
+3. Type 'stop' in console and edit the `config.yml` to your liking  
 
-- [x] RakNet broadcasting
-- [x] Joining the remote server
-- [x] Chat and commands support
-  - [ ] Proper translation support
-- [ ] Chunks
-   - [x] Block translation (on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
-   - [ ] Block entities
-   - [ ] Biome colours
-- [ ] Player movement (somewhat working on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
-- [ ] Inventory support
-  - [x] Item NBT translation (name and lore, more to come soon)
-- [x] Viewing entities (on the [chunks](https://github.com/DragonetMC/DragonProxy/tree/chunks) branch)
-- [x] Effects
-- [ ] Block breaking / placing
-- [x] Authentication (online mode)
-- [x] Titles
-- [x] Bossbar
-- [ ] Scoreboard
-- [ ] Statistics viewing (./stats)
-  - [x] General
-  - [ ] Items
-  - [ ] Mobs
+If you are having trouble please refer to our [Discord](https://invite.gg/DragonetMC).
 
-A more comprehensive TODO list will be created in an issue in the future.
+## Compiling
+### Prerequisites
+* [Apache Maven](https://maven.apache.org/download.cgi)  
+* Java 8+  
+* Git bash  
 
-### Download
-No updated releases are currently available.
- - [snapshots](https://ci.codemc.org/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/): developments builds, unstable, latest features (recommended)
-
-### Libraries used
-* [NukkitX Protocol Library](https://github.com/NukkitX/Protocol)
-* [MCProtocolLib by Steveice10](https://github.com/Steveice10/MCProtocolLib)
+### Instructions 
+1. Clone the repo: `git clone --recursive https://github.com/DragonetMC/DragonProxy`  
+2. Go to the repo folder `cd DragonProxy` (or whatever you called it) 
+3. Execute `mvn clean package`  
+  
+> The output jar can be found at `bootstrap/target/DragonProxy.jar`.
