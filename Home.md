@@ -19,7 +19,9 @@ and configuration files.
 ## Setup
 1. Download the latest build [on jenkins](https://ci.codemc.io/job/DragonetMC/job/DragonProxy/lastSuccessfulBuild/).  
 2. Run DragonProxy with `java -jar DragonProxy.jar`  
-3. Type 'stop' in console and edit the `config.yml` to your liking  
+3. Type 'stop' in console and edit the `config.yml` to your liking
+
+The raw basic config options you need to change to get things running are ``remote-address`` and ``remote-port`` this is the Java server IP/Port you want to connect to on bedrock.
 
 If you are having trouble please refer to our [Discord](https://invite.gg/DragonetMC).
 
