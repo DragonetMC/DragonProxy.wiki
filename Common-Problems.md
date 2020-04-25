@@ -7,4 +7,8 @@ This issue can be solved easily by opening PowerShell in adminstrator mode and t
 CheckNetIsolation LoopbackExempt -a -n="Microsoft.MinecraftUWP_8wekyb3d8bbwe"
 ```
 
+###Authentication error: Access Token can not be null or empty
+
+You've got DragonProxy in offline mode but the java server you're attempting to connect to requires authentication
+
 **TODO** (but until its done, why not join our [Discord server](https://invite.gg/DragonetMC)?
