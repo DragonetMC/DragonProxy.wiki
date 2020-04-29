@@ -23,6 +23,8 @@ and configuration files.
 
 The raw basic config options you need to change to get things running are ``remote-address`` and ``remote-port`` this is the Java server IP/Port you want to connect to on bedrock.
 
+Then on your bedrock device type to IP of the PC running DragonProxy to join. 
+
 If you are having trouble please refer to our [Discord](https://invite.gg/DragonetMC).
 
 ## Compiling
